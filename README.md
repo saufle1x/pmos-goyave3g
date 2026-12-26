@@ -293,9 +293,13 @@ Used only as a reference for device-specific files. Redistribution rights for an
 
 The links above identify upstream references. Check that the published sources include the exact versions and modifications used for this build, and follow the licenses that apply to each component.
 
+## Contributors
+
+- **[saufle1x](https://github.com/saufle1x)** maintains the build and tests it on the SM-T116.
+- **OpenAI Codex** helped prepare the installation guide, verify the installer checksum and publish the v0.7 release.
+
 ## Credits
 
-- saufle1x(tester) (and Codex!) - Build maintainer and device testing.
 - JoseskVolpe - Kernel and device-port repositories.
 - postmarketOS contributors.
 - Alpine Linux contributors.
